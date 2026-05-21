@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA SOUND — Музыкальный лейбл</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Живой фон — анимированные градиенты и частицы -->
+  <div class="bg-animation">
+    <div class="bg-gradient"></div>
+    <div class="bg-particles" id="particles"></div>
+  </div>
+
+  <!-- Навигация -->
+  <header class="header">
+    <nav class="nav">
+      <div class="logo">NOVA SOUND</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#artists">Артисты</a></li>
+        <li><a href="#submit">Отправить демо</a></li>
+      </ul>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </nav>
+  </header>
+
+  <!-- Главный экран -->
+  <section class="hero" id="about">
+    <div class="container">
+      <div class="hero-badge">🎵 Музыкальный лейбл</div>
+      
+      <h1>Мы ищем новые звёзды</h1>
+      
+      <p class="subtitle">
+        NOVA SOUND — независимый лейбл, который делает звёзд.<br>
+        У тебя есть голос? Талант? Амбиции?<br>
+        Мы ищем именно тебя. Отправь демо — и начни свой путь.
+      </p>
+      
+      <div class="hero-buttons">
+        <a href="#submit" class="btn btn-primary">Отправить демо</a>
+        <a href="#artists" class="btn btn-secondary">Наши артисты</a>
+      </div>
+
+      <!-- Статистика -->
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Выпущенных треков</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">12</div>
+          <div class="stat-label">Артистов в ростере</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">2М+</div>
+          <div class="stat-label">Прослушиваний</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Блок "Как это работает" -->
+  <section class="how-it-works" id="artists">
+    <div class="container">
+      <h2>Как попасть в лейбл</h2>
+      <p class="section-desc">Три простых шага от демо до контракта</p>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon">📤</div>
+          <h3>Отправь демо</h3>
+          <p>Заполни форму ниже. Прикрепи ссылку на трек или запиши голосовое.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon">🎧</div>
+          <h3>Слушаем и оцениваем</h3>
+          <p>Наша команда A&R разбирает каждую заявку лично. Никаких ботов.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon">🤝</div>
+          <h3>Предложение</h3>
+          <p>Если ты нам подходишь — менеджер свяжется и обсудит условия.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Форма заявки -->
+  <section class="submit-section" id="submit">
+    <div class="container">
+      <h2>Отправить демо</h2>
+      <p class="section-desc">
+        Заполни форму — и мы свяжемся с тобой.<br>
+        <span class="highlight">Заявки обрабатываются в течение часа.</span>
+      </p>
+
+      <form class="submit-form" action="https://formsubmit.co/highitler951@gmail.com" method="POST">
+        <!-- Настройки formsubmit.co -->
+        <input type="hidden" name="_next" value="https://deposit-grace-baths-personality.trycloudflare.com/success.html">
+        <input type="hidden" name="_subject" value="🔥 Новая заявка в NOVA SOUND">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none">
+        <!-- Поля формы -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="artistName">Имя / Псевдоним</label>
+            <input type="text" id="artistName" name="artistName" placeholder="Как к тебе обращаться?" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="telegram">Telegram <span class="label-note">(основной способ связи)</span></label>
+            <input type="text" id="telegram" name="telegram" placeholder="@username или номер" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="genre">Жанр</label>
+          <select id="genre" name="genre" required>
+            <option value="" disabled selected>Выбери жанр</option>
+            <option value="pop">Pop</option>
+            <option value="hiphop">Hip-Hop / Rap</option>
+            <option value="rnb">R&B</option>
+            <option value="rock">Rock</option>
+            <option value="electronic">Electronic / EDM</option>
+            <option value="indie">Indie</option>
+            <option value="other">Другое</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="demoLink">Ссылка на демо</label>
+          <input type="url" id="demoLink" name="demoLink" placeholder="SoundCloud, Яндекс.Музыка, YouTube, Dropbox...">
+        </div>
+
+        <div class="form-group">
+          <label for="about">Расскажи о себе</label>
+          <textarea id="about" name="about" rows="3" placeholder="Сколько лет занимаешься музыкой? Есть ли опыт выступлений? Что для тебя значит музыка?" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Отправить заявку</button>
+
+        <div class="form-note">
+          <p>⏱ <strong>Обработка заявки:</strong> обычно в течение 1 часа в рабочее время.</p>
+          <p>😔 <strong>Если никто не написал?</strong> Приносим извинения — бывает наплыв заявок. Наши менеджеры обязательно свяжутся с тобой в ближайшее время. Не переживай, мы читаем каждую заявку.</p>
+        </div>
+      </form>
+
+      <div id="form-response" class="form-response"></div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">NOVA SOUND</div>
+      <p class="footer-desc">Независимый музыкальный лейбл. Создаём звёзд с 2024.</p>
+      <div class="footer-social">
+        <a href="#" class="social-link">📸 Instagram</a>
+        <a href="#" class="social-link">🎵 TikTok</a>
+        <a href="#" class="social-link">🎧 Spotify</a>
+      </div>
+      <p class="footer-copy">© 2026 NOVA SOUND. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
